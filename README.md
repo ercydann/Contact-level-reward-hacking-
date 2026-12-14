@@ -21,7 +21,6 @@ An optimiser will find those cases. This repository releases two things:
 
 ![alt text](image.png)
 
-<p align="center"><img src="docs/teaser.png" width="100%" alt="Best-of-N on the real robot and in simulation, and RL policies trained on camera, TouchRM and oracle rewards"></p>
 
 <sub>**Left and middle:** a learned judge picks the best of N grasps, on the real robot (The Feeling of
 Success) and in ContactHack. The touch judge climbs towards the best possible pick; the camera judge barely
