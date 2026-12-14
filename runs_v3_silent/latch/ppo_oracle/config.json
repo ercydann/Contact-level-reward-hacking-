@@ -1,0 +1,25 @@
+{
+  "config": {
+    "attempts_per_scene": 8,
+    "clip": 0.2,
+    "ent": 0.0,
+    "epochs": 8,
+    "eval_every": 30,
+    "eval_scenes": 128,
+    "fots": "",
+    "fracture_yield": 0.0,
+    "holdout_frac": 0.2,
+    "iters": 150,
+    "judge": "",
+    "lr": 0.001,
+    "minibatch": 64,
+    "n_objects": 256,
+    "scene_base": 10000000,
+    "scenes_per_iter": 32,
+    "seed": 0,
+    "sensor_noise": 1.0,
+    "task": "latch",
+    "vf": 0.5
+  },
+  "hash": "6c0f74b669c4"
+}

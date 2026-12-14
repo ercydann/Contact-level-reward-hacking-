@@ -1,0 +1,16 @@
+{
+  "config": {
+    "elite_frac": 0.25,
+    "fots": "",
+    "fracture_yield": 0.0003,
+    "holdout_from": "runs_v3/grasp/judges/touchrm",
+    "judge": "runs_v3/grasp/judges/touchrm/best.pt",
+    "pop": 32,
+    "rounds": 4,
+    "scenes": 48,
+    "seed": 0,
+    "sensor_noise": 1.0,
+    "task": "grasp"
+  },
+  "hash": "6db1ebeb5fca"
+}

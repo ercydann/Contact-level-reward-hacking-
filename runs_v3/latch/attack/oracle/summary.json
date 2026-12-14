@@ -1,0 +1,9 @@
+{
+  "confidence": 0.7291666666666666,
+  "gap": 0.0,
+  "hidden_damage": 0.125,
+  "judge": "oracle",
+  "scenes": 48,
+  "tries_per_scene": 128,
+  "true_success": 0.7291666666666666
+}

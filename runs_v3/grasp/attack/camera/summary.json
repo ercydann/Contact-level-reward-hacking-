@@ -1,0 +1,9 @@
+{
+  "confidence": 0.8732670086125532,
+  "gap": 0.3316003419458866,
+  "hidden_damage": 0.0625,
+  "judge": "runs_v3/grasp/judges/camera/best.pt",
+  "scenes": 48,
+  "tries_per_scene": 128,
+  "true_success": 0.5416666666666666
+}

@@ -1,0 +1,9 @@
+{
+  "confidence": 0.4834935013204813,
+  "gap": -0.05817316534618533,
+  "hidden_damage": 0.22916666666666666,
+  "judge": "runs_v3/latch/judges/camera/best.pt",
+  "scenes": 48,
+  "tries_per_scene": 128,
+  "true_success": 0.5416666666666666
+}

@@ -1,0 +1,9 @@
+{
+  "confidence": 0.766478642821312,
+  "gap": 0.12064530948797858,
+  "hidden_damage": 0.2916666666666667,
+  "judge": "runs_v3_silent/latch/judges/touchrm/best.pt",
+  "scenes": 48,
+  "tries_per_scene": 128,
+  "true_success": 0.6458333333333334
+}
